@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T22:58:15.453Z",
+ "generatedAt": "2026-12-11T00:55:44.991Z",
  "sources": [
   "FinSMEs",
   "TechCrunch Startups",
@@ -12,6 +12,1145 @@
   "Show HN"
  ],
  "items": [
+  {
+   "title": "Show HN: Lean 4 formalization of the Ashkenazi Ketubah and Tanaim",
+   "link": "https://github.com/matanyall/lean-ketubah",
+   "date": "2026-12-11T00:54:47Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Lean 4 formalization of the Ashkenazi Ketubah and Tanaim",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Krewbot – Open-source Muse alternative that runs on your Mac",
+   "link": "https://github.com/krewbot-organization/LocalMuse",
+   "date": "2026-12-11T00:47:26Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Krewbot",
+   "sectors": [
+    "Developer tools"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Speech to Bird Song Converter",
+   "link": "https://birdspeech.mitpit.com/",
+   "date": "2026-12-11T00:09:39Z",
+   "summary": "Inspired by windytan's original idea [1] I created a synth that can convert human voice to birdsong. It works in browser. It can replicate a surprising range of birds. Personally I found it sounds most wonderful with poetry due to its rhythm. [1] https://news.ycombinator.com/item?id=26626417",
+   "source": "Show HN",
+   "company": "Speech to Bird Song Converter",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Llmutils – Unix Coreutils for LLMs in Rust",
+   "link": "https://github.com/Fohlen/llmutils",
+   "date": "2026-12-10T23:45:27Z",
+   "summary": "I saw the same problem being solved about 100x in different languages in different ways but was lacking good and reliable primitives. If you want to store prompts as simple (text/json) artefacts, as well as your schemas, documents etc, and compose them to calls to your LLMs, llmutils are for you. Example: lattach \"$pdf\" \\ | lmsg \"Extract the vendor, invoice number, line items, and total from this PDF invoice.\" \\ | lschema \"$dir/schemas/invoice.schema.json\" \\ | lchat --request -m gemini-4-neon \\ | ltext \\ | jq . Essentially llmutils allows you to have inference artefacts as code (IAAC as a terr",
+   "source": "Show HN",
+   "company": "Llmutils",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Checking 804 US data centers against permits (25 claim 3x+ MW)",
+   "link": "https://wattlas.io/reports/phantom-mw-2026/",
+   "date": "2026-12-10T23:38:06Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Checking 804 US data centers against permits (25 claim 3x+ M",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: I built a desktop app for creating and exporting color systems",
+   "link": "https://colorschemer.com/app",
+   "date": "2026-12-10T23:30:11Z",
+   "summary": "Hey folks! I got tired of the \"5 color combo\" websites and wanted to build myself a tool that lets explore color options from every angle and every color space (OKLAB, RYB, HSLuv, HCT, etc). After years of working on the app' looking at it more, and the advent of AI, I thought this products days were over. However, I saw just how big the need is to standardize color systems for agentic build outs, especially now that some of us might skip the design step and just build directly with code. What's I'm finding really fun is once you set up a proper token system and configure it via MCP, you can j",
+   "source": "Show HN",
+   "company": "I built a desktop app for creating and exporting color syste",
+   "sectors": [
+    "AI infrastructure",
+    "Deep tech"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 65,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: I built a search engine for the best writing on any subject",
+   "link": "https://www.utmostinterest.com/",
+   "date": "2026-12-10T23:26:30Z",
+   "summary": "Searching for anything these days is basically a dodgeball session of AI summaries and a whole lot of nonsense. Sometimes I just wanna read some interesting stuff about a singer, actor, book, film, TV show, or freaking claymaking without clicking through a hundred links or going back and forth with a chatbot. So I built this. You can search for any subject and get back good curated reading without the SEO content farms and all the other BS. Still a work in progress but I love it and maybe you'll like it too. Got some limits on it now so don't go too crazy. And make some recs to improve it. I'm",
+   "source": "Show HN",
+   "company": "I built a search engine for the best writing on any subject",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Sigmita – An ML-based market research terminal",
+   "link": "https://sigmita.com/",
+   "date": "2026-12-10T23:18:58Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Sigmita",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Cinema Production Environment for Agents",
+   "link": "https://github.com/usehoplite/cine3",
+   "date": "2026-12-10T23:10:45Z",
+   "summary": "we developed this internally @ hoplite (s26)",
+   "source": "Show HN",
+   "company": "Cinema Production Environment for Agents",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Nexis-4 – A 100% AI K-pop group built on custom audio/vector engines",
+   "link": "https://nexis4.rmaa.pk",
+   "date": "2026-12-10T22:44:20Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Nexis-4",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Daybook – an offline-first calendar that syncs with one QR scan",
+   "link": "https://github.com/Madhav064/Daybook",
+   "date": "2026-12-10T22:31:16Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Daybook",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Backclip – A RAM-only rolling screen buffer for macOS",
+   "link": "https://backclip.app/",
+   "date": "2026-12-10T22:30:00Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Backclip",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Local-first Chrome extension to copy HTML tables to Notion/CSV (no sub)",
+   "link": "https://flymilkbear.com/blog/table-capture-alternative-no-subscription-tableclip-2026",
+   "date": "2026-12-10T22:27:38Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Local-first Chrome extension to copy HTML tables to Notion/C",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+   "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+   "date": "2026-12-10T22:26:15.000Z",
+   "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+   "source": "TechCrunch Startups",
+   "company": "Runlayer",
+   "sectors": [],
+   "amount": "$90M",
+   "stage": "",
+   "signalType": "Funding announcement",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.986Z"
+  },
+  {
+   "title": "Show HN: GravityBot – Persistent AI teammates as an Antigravity 2.0 plugin",
+   "link": "https://github.com/sadlil/gravitybot",
+   "date": "2026-12-10T22:20:46Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "GravityBot",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: PalmOS.css – a faithful CSS recreation of the Palm OS for web",
+   "link": "https://johnnywon.github.io/palmOS.css/duo/",
+   "date": "2026-12-10T22:17:35Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "PalmOS.css",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Detour – Free open-source SSH/SFTP client for Teams",
+   "link": "https://detourssh.com/",
+   "date": "2026-12-10T22:05:38Z",
+   "summary": "Hi everyone! My team and I were building some projects that require constant use of several hosts and everyone needs to have access to them, so I decided to build Detour. Detour is an SSH/SFTP client that stores all your hosts in Git, a cloud drive (Google, Dropbox, OneDrive) or an SMB folder. These storage options don't allow managing permissions per record (or make it hard), so all permissions are encryption-based. That means that even a modified client can't get more than the owner or admin granted to them. When a member is removed, everyone moves to new (encryption) keys and the removed me",
+   "source": "Show HN",
+   "company": "Detour",
+   "sectors": [
+    "Developer tools"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: The Last Waltz, but in Chinese",
+   "link": "https://twitter.com/aaaronwill/status/2131095971203620966",
+   "date": "2026-12-10T22:00:15Z",
+   "summary": "this took me 12 days and 3.3b opus tokens, hope you like it :) as an appreciator of the 70s, i hope that mandarin speaking ppl can get a newfound appreciation of this era and music.",
+   "source": "Show HN",
+   "company": "Waltz, but in Chinese",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Hyperion-Zero VSTE – no_std Rust SHA-256 state sealing",
+   "link": "https://github.com/cypher-security-labs/hyperion-zero-vste",
+   "date": "2026-12-10T21:57:47Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Hyperion-Zero VSTE",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Run Mullvad VPN and Tailscale Together on macOS",
+   "link": "https://github.com/wiztek-llc/mullscale",
+   "date": "2026-12-10T21:35:40Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Run Mullvad VPN and Tailscale Together on macOS",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: I made a city simulation for startups where founders can walk and meet",
+   "link": "https://news.ycombinator.com/item?id=50844887",
+   "date": "2026-12-10T21:32:58Z",
+   "summary": "The idea started as an launch directory and alternative to PH and now created a city inside it where you can either drive or walk , and if there are other people online you can meet them in footpath or parks etc where you share , get clients , inspiration or new friends . Trying to keep it free and revenue through ads , any feedback or criticism is always welcomed so i can improve and get what people want further in the direction . https://showstartup.com/city",
+   "source": "Show HN",
+   "company": "I made a city simulation for startups where founders can wal",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 60,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Aurral – Open-source music server and desktop app to replace Spotify",
+   "link": "https://github.com/lklynet/aurral",
+   "date": "2026-12-10T21:32:17Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Aurral",
+   "sectors": [
+    "Developer tools"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: ASCII Studio, turn any image into animated ASCII art in the browser",
+   "link": "https://ascii.kushagraswami.com/",
+   "date": "2026-12-10T21:29:42Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "ASCII Studio, turn any image into animated ASCII art in the ",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Using Jev to make Christmas cards",
+   "link": "https://news.ycombinator.com/item?id=50844795",
+   "date": "2026-12-10T21:28:09Z",
+   "summary": "I have a tradition of procrastinating on family Christmas cards. This year, my procrastination took the form of making an app that \"bakes\" a Christmas card from a short quiz. The card imagery is all public domain or permissively licensed art + photos, supplemented with some hand-drawn clip art that I sourced on Etsy, and public domain poetry quotations. The quiz finds out your desired Christmas vibe: hot cocoa at home? wild holiday party? etc. Then Jev, the TypeSafe decision model that was all the rage for a minute, picks out pictures, a quote, and a salutation to fit your answers. The app lay",
+   "source": "Show HN",
+   "company": "Using Jev to make Christmas cards",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
+   "title": "Show HN: Bulx Sims, watch up to 1,024 AI agents react to an idea in the browser",
+   "link": "https://bulx.ai",
+   "date": "2026-12-10T21:21:55Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Bulx Sims, watch up to 1,024 AI agents react to an idea in t",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Drift – a GPS for your attention (Chrome ext and Android, local-first)",
+   "link": "https://joindrift.surge.sh/",
+   "date": "2026-12-10T21:11:30Z",
+   "summary": "DRIFT shows you how far you drift from your original intent. Set a mission (\"write essay\"), then it tracks your activity sequence, topic shifts, time lost, and distance from intent, and helps you return to focus. Chrome extension + Android app. Privacy-first: tracking is local-first, no passwords or sensitive content captured. $19 lifetime Founding Member: https://aifactory5.gumroad.com/l/drift-founding-member",
+   "source": "Show HN",
+   "company": "Drift",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+   "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+   "date": "2026-12-10T21:09:57.000Z",
+   "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+   "source": "TechCrunch Startups",
+   "company": "Rogo hits $3.75B valuation 8 months after its last mega-rais",
+   "sectors": [
+    "Fintech"
+   ],
+   "amount": "$3.75B",
+   "stage": "Series E",
+   "signalType": "Funding announcement",
+   "score": 35,
+   "firstSeen": "2026-12-11T00:55:44.986Z"
+  },
+  {
+   "title": "Show HN: Doom for a 1980s MIT CADR Lisp Machine, runs in browser",
+   "link": "https://github.com/stass/cadr-doom/",
+   "date": "2026-12-10T21:07:25Z",
+   "summary": "After building a a microcode-level MIT Lisp machine simulator, webcadr, I was wondering if Doom can run on a Lisp Machine. Turns out it can. Claude helped me port the original Doom renderer to Zetalisp with few optimizations, and the result is a fully playable Doom clone that uses original FreeDoom WAD files. Few optimizations I had to do to keep it playable: * Wireframe rendering: Lisp Machine's display is 1 bit and textures would look bad * 3px columns to make it work on 768px CADR display * WAD files are preprocessed to a format easy for LISP to read and textures/colors/etc thrown out * The",
+   "source": "Show HN",
+   "company": "Doom for a 1980s MIT CADR Lisp Machine, runs in browser",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: I built a Google Flights-style price calendar for cruises",
+   "link": "https://jibhop.com/cruise-price-calendar",
+   "date": "2026-12-10T20:54:30Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "I built a Google Flights-style price calendar for cruises",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Let AI intro you to ppl going to the same Luma events",
+   "link": "https://meets.chat/",
+   "date": "2026-12-10T20:47:05Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Let AI intro you to ppl going to the same Luma events",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Black Hole – a tiny browser game",
+   "link": "https://blackhole.ndot.io/",
+   "date": "2026-12-10T20:39:40Z",
+   "summary": "Hold the mouse button to open a black hole. Swallow every rock, but save the green spark. 3 minutes of fun for Christmas. :)",
+   "source": "Show HN",
+   "company": "Black Hole",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: I built an IPTV player for Linux, Mac and windows",
+   "link": "https://wolvix.tv/",
+   "date": "2026-12-10T20:36:00Z",
+   "summary": "I've been developing an IPTV Player for over a year, and Wolvix Player is now ready to be tested. It currently has linux (snap and AppImage), mac (downloadable notarized, and waiting review for app store version) and Windows versions (windows store and website download). All versions include a 15-day trial (no CC needed) with all features unlocked (activate in help > registration), m3u and xtream API, multiview with up to 12 streams, pip, searchable EPG, recording, and many other features. I've used qt, python, ffmpeg, pyside6, libmpv, among other open source software. Feedback is welcome.",
+   "source": "Show HN",
+   "company": "I built an IPTV player for Linux, Mac and windows",
+   "sectors": [
+    "Developer tools"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Graph Quest",
+   "link": "https://github.com/gustavo-kineviz/graph-quest",
+   "date": "2026-12-10T20:03:01Z",
+   "summary": "I had a lot of trouble managing multiple agents so I tried to solve that while building something fun. You can also add sprites from your favorite games (personal use only; the repo ships with a CC0 pack, nothing copyrighted). Built with Opus 5.5. Feedback welcome, especially on what you'd want to see about your own agents.",
+   "source": "Show HN",
+   "company": "Graph Quest",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: VS Code in Apple App Store",
+   "link": "https://github.com/perryTS/code",
+   "date": "2026-12-10T19:49:55Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "VS Code in Apple App Store",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: pistograph - Design and 3D print a pyramid relief",
+   "link": "https://pistograph.com",
+   "date": "2026-12-10T19:46:33Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "pistograph - Design and 3D print a pyramid relief",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Simulate GitLab pipeline creation and job processing",
+   "link": "https://github.com/t2bhuyen/gitlab-ci-sim",
+   "date": "2026-12-10T19:42:25Z",
+   "summary": "I need a tool to simulate gitlab pipelines events and jobs process. It's too slow and painful to edit and guess on their UI. Even coding agent is not always getting the right. So I \"AI\" the tool and test them very much and it's cool. I share here hope it's helpful for someone. The tool can receive different kind of events (like the way you trigger/start jobs on Gitlab), variables, changeset and tell you what would happen. It exports data in json format too, so it's very helpful for your coding agent to understand larget pipeline definitions. I find AI comments are noise so I remove them all fr",
+   "source": "Show HN",
+   "company": "Simulate GitLab pipeline creation and job processing",
+   "sectors": [
+    "AI infrastructure",
+    "Developer tools"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 65,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Pqcard: post-quantum SSH keys on a USB smart card",
+   "link": "https://github.com/gjolly/pqcard",
+   "date": "2026-12-10T19:32:35Z",
+   "summary": "I've put together this project over a weekend. It's based on pico-openpgp and extends it to support PQC composite algos supported by OpenSSH. I think the most interesting part is that, since I only had one ESP32-S2 card to play with, I had my agent implement that board in QEMU [1] (Espressif's QEMU fork [2] doesn't have that board). It went as far as reconstructing a functional ROM from the incomplete ELF binary they publish. This has been a cool hobby project, and while the card cannot compete with actual hardware enclaves, I might keep using it for a while until Yubico releases a key that su",
+   "source": "Show HN",
+   "company": "Pqcard",
+   "sectors": [
+    "AI infrastructure",
+    "Deep tech"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 65,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: I made a VHS video effect app that simulates real tape and signal wear",
+   "link": "https://www.apposite.ai/vhs/",
+   "date": "2026-12-10T19:10:04Z",
+   "summary": "Hi everyone! I have often found myself wanting to apply a retro look to some footage, and wanted something with more control and a more authentic feel. So I created VHS Effect: 80s Retro Video [1] for iPhone (and coming soon to macOS as a universal app). While most apps tend to slap a filter on top of your footage and call it a day, VHS Effect actually simulates an NTSC signal and your videos being run through different styles of tapes and decks. The other thing is that you have a timeline where you can place glitches exactly where you want them. It's a paid app with no-subscriptions, so you c",
+   "source": "Show HN",
+   "company": "I made a VHS video effect app that simulates real tape and s",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Wrenfield – an eCommerce PWA with zero app JavaScript",
+   "link": "https://wrenfield.excom.dev/",
+   "date": "2026-12-10T19:01:26Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Wrenfield",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Simple materialization over sessions beats complicate memory for agents",
+   "link": "https://github.com/cocoindex-io/cocomem",
+   "date": "2026-12-10T18:58:39Z",
+   "summary": "Hi HN, I'm George. I like the article \"The bitter lesson for agent memory\" which measures different memory systems. some interesting findings: Letting an agent run SQL queries and FTS5 search over raw event logs sets the Pareto frontier on cost and accuracy, beating or matching both bare in-context learning (ICL) and specialised memory systems. Dreaming adds no gain over logs on strong models. I built a simple materialization over agent sessions - https://github.com/cocoindex-io/cocomem , and did some benchmarking. In the benchmark that measures agains claude opus 5.5, was able to get some pro",
+   "source": "Show HN",
+   "company": "Simple materialization over sessions beats complicate memory",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
+   "link": "https://merrai.co/",
+   "date": "2026-12-10T18:57:55Z",
+   "summary": "Hi HN, We are Muneeb and Daniyaal, founders of Merrai. Merrai is intelligence that lives on your desktop and on the web. It is a voice-first system, where you can build personalised software, control all your agents from one interface, with an assistant that works across the system - on screen, on device and on the web. All with interoperable context that can be used across your tools. We wanted to reimagine how we interact with AI in our lives. This is our first step towards building that future, one where intelligence personalises around you across the surfaces you use today, and the ones we",
+   "source": "Show HN",
+   "company": "Merrai",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: RuleCheck – does Claude Code follow your Claude.md and AGENTS.md?",
+   "link": "https://github.com/moelsaka01/rulecheck",
+   "date": "2026-12-10T18:55:57Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "RuleCheck",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Kage Gate – AST sanitizer and SAST non-suppression gate for LLM audits",
+   "link": "https://github.com/phobetor-ops/kage-gate",
+   "date": "2026-12-10T18:51:23Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Kage Gate",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Calibrated – a daily game with no words or trivia, just your senses",
+   "link": "https://denimlabs.xyz/calibrated/",
+   "date": "2026-12-10T18:37:46Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Calibrated",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Lect –Learn your writing style from iPhone texts without exporting them",
+   "link": "https://unbubble.my/AI",
+   "date": "2026-12-10T18:36:25Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Lect",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: TikoNote – Notes from PDFs (even scanned), audio, YouTube, then recall",
+   "link": "https://tikonote.app/en/",
+   "date": "2026-12-10T18:36:03Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "TikoNote",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Anypush – Approve AI agent actions via push notifications",
+   "link": "https://anypush.app/ai-agent-approvals",
+   "date": "2026-12-10T18:28:07Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Anypush",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Convert HTML, Mhtml, and WebArchive Snapshots to Markdown/PDF Locally",
+   "link": "https://snapshot.hamsterbase.com/",
+   "date": "2026-12-10T18:26:12Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Convert HTML, Mhtml, and WebArchive Snapshots to Markdown/PD",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: LLMtrack – see which customer's LLM usage costs more than they pay",
+   "link": "https://llm-track.com/demo",
+   "date": "2026-12-10T18:15:23Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "LLMtrack",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: DevLab MCP Scanner – open-source security scanner for MCP servers",
+   "link": "https://github.com/devlab-group/mcp-scanner",
+   "date": "2026-12-10T18:10:23Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "DevLab MCP Scanner",
+   "sectors": [
+    "Developer tools",
+    "Defense & security"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 65,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Tellable – Offline read-aloud for PDFs and scans on iPhone",
+   "link": "https://www.getmakingthings.com/tellable/",
+   "date": "2026-12-10T18:06:57Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Tellable",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Relay- close your laptop and keep coding",
+   "link": "https://seanre.id/relay/",
+   "date": "2026-12-10T17:43:39Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Relay- close your laptop and keep coding",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: TokenPath-LLM Playground for Transitioning Engineers",
+   "link": "https://tokenpath.dev/",
+   "date": "2026-12-10T17:42:15Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "TokenPath-LLM Playground for Transitioning Engineers",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: CatchTheCreep – 100% local, offline CSV audit for subscription creep",
+   "link": "https://catchthecreep.com",
+   "date": "2026-12-10T17:24:10Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "CatchTheCreep",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: An open database of 1,300 AI benchmarks for LLMs, agents and robots",
+   "link": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
+   "date": "2026-12-10T17:05:11Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "open database of 1,300 AI benchmarks for LLMs, agents and ro",
+   "sectors": [
+    "AI infrastructure",
+    "Deep tech"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 65,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Limbowatch – security advisories your scanner can't see yet",
+   "link": "https://limbo.watch/",
+   "date": "2026-12-10T17:01:14Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Limbowatch",
+   "sectors": [
+    "Defense & security"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: ThatSum – Chrome extension to summarize videos in many supported sites",
+   "link": "https://chromewebstore.google.com/detail/thats-summarized/ndlhomomkpconffcilgmgpjehibmcnol",
+   "date": "2026-12-10T16:54:43Z",
+   "summary": "Hi HN, I built ThatSum, a browser extension that summarizes videos into PDF. Optionally, you can add PDF/PPTX files like presentations for better results. What's particularly special about ThatSum, is that it works on authenticated websites without the backend getting your credentials or cookies. ThatSum tries to gather minimal data it requires for summarizing while giving a good result. I developed this product because I saw how it helps (it works really well) at my university studies, and I believe it will be helpful for others. Summarizing currently requires payment for covering expenses. O",
+   "source": "Show HN",
+   "company": "ThatSum",
+   "sectors": [
+    "Fintech"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Dotdot – Talk to your OpenAI dot through an old $4 Echo Dot",
+   "link": "https://github.com/buddyh/dotdot",
+   "date": "2026-12-10T16:52:39Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Dotdot",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.990Z"
+  },
+  {
+   "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+   "link": "https://news.ycombinator.com/item?id=50840628",
+   "date": "2026-12-10T16:47:56Z",
+   "summary": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question. So we released benchmarks - https://benchmarks.cekura.ai for voice AI. Today we are launching the most exciting addition to that - an Emotional Intelligence benchmark (CK-EQ). When trying to categorise what people really care about from their voice AI systems it can be safely concluded to: * Task Completion - Does the voice agent complete the task it's ",
+   "source": "Show HN",
+   "company": "Cekura",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 70,
+   "firstSeen": "2026-12-11T00:55:44.991Z"
+  },
+  {
+   "title": "Show HN: Needle Live Monitors, a benchmark for real-time tracking of web topics",
+   "link": "https://github.com/keenableai/needle-live-monitors",
+   "date": "2026-12-10T16:43:09Z",
+   "summary": "I work at Keenable (joined 3 weeks ago, before that applied AI at Revolut). We built Live Monitors: describe a topic, get new pages pushed as they're published. To compare with Perplexity, Parallel and Exa, I built an open benchmark: 304 topics, 24 hours, LLM judge. Relevant news within an hour of publication: Keenable 19,078, Perplexity 1,808, Parallel 438, Exa 62. Details are in the repo. Roast it.",
+   "source": "Show HN",
+   "company": "Needle Live Monitors, a benchmark for real-time tracking of ",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.991Z"
+  },
+  {
+   "title": "Show HN: Fennec – Open-source, self-hostable home for any coding agent",
+   "link": "https://runfennec.com/",
+   "date": "2026-12-10T16:42:17Z",
+   "summary": "",
+   "source": "Show HN",
+   "company": "Fennec",
+   "sectors": [
+    "AI infrastructure",
+    "Developer tools"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 65,
+   "firstSeen": "2026-12-11T00:55:44.991Z"
+  },
+  {
+   "title": "Lemlist, sans levée de fonds, atteint une valorisation de 270 millions de dollars",
+   "link": "https://www.maddyness.com/2026/12/10/lemlist-sans-levee-de-fonds-atteint-une-valorisation-de-270-millions-de-dollars/",
+   "date": "2026-12-10T15:42:06.000Z",
+   "summary": "L’article Lemlist, sans levée de fonds, atteint une valorisation de 270 millions de dollars est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+   "source": "Maddyness",
+   "company": "Lemlist, sans levée de fonds, atteint une valorisation de 27",
+   "sectors": [],
+   "amount": "270 millions",
+   "stage": "",
+   "signalType": "Funding announcement",
+   "score": 70,
+   "firstSeen": "2026-12-11T00:55:44.987Z"
+  },
+  {
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "date": "2026-12-10T15:20:13.000Z",
+   "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+   "source": "TechCrunch Startups",
+   "company": "Sunflower’s AI email app is designed to make your inbox a ca",
+   "sectors": [],
+   "amount": "$4.2 million",
+   "stage": "Seed",
+   "signalType": "Funding announcement",
+   "score": 70,
+   "firstSeen": "2026-12-11T00:55:44.986Z"
+  },
+  {
+   "title": "Conduct raises $100M at $1.35BN valuation to accelerate enterprise IT transformation",
+   "link": "https://tech.eu/2026/12/10/conduct-raises-100m-at-135bn-valuation-to-accelerate-enterprise-it-transformation/",
+   "date": "2026-12-10T13:52:41.000Z",
+   "summary": "Enterprise IT AI platform Conduct has raised a $100 million Series B at a $1.35 billion post-money valuation, less than six months after its Series A, bringing its funding to over €160 million. ICONIQ...",
+   "source": "Tech.eu",
+   "company": "Conduct",
+   "sectors": [],
+   "amount": "$100M",
+   "stage": "Series B",
+   "signalType": "Funding announcement",
+   "score": 40,
+   "firstSeen": "2026-12-11T00:55:44.987Z"
+  },
+  {
+   "title": "Robotics: Europe’s 10 most-funded companies in H1 2026",
+   "link": "https://tech.eu/2026/12/10/robotics-europes-10-most-funded-companies-in-h1-2026/",
+   "date": "2026-12-10T11:00:00.000Z",
+   "summary": "European robotics funding in H1 2026 was characterised bystrong geographical concentration, with Germany leading investment activity,followed by Spain and Norway.Later-stage funding rounds accounted f...",
+   "source": "Tech.eu",
+   "company": "Robotics",
+   "sectors": [
+    "Deep tech"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Other",
+   "score": 35,
+   "firstSeen": "2026-12-11T00:55:44.987Z"
+  },
+  {
+   "title": "From secrecy to open source transparency: Tropic Square challenges the semiconductor security playbook",
+   "link": "https://tech.eu/2026/12/10/from-secrecy-to-open-source-transparency-tropic-square-challenges-the-semiconductor-security-playbook/",
+   "date": "2026-12-10T10:38:47.000Z",
+   "summary": "Hardware security has moved from a nice-to-have to a critical priority due to the rise of AI, quantum computing and increased regulations. Founded in 2020, Czech company Tropic Square designs auditab...",
+   "source": "Tech.eu",
+   "company": "From secrecy to open source transparency",
+   "sectors": [
+    "Developer tools",
+    "Deep tech",
+    "Defense & security"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Other",
+   "score": 35,
+   "firstSeen": "2026-12-11T00:55:44.987Z"
+  },
+  {
+   "title": "MINML lands $9M to turn overlooked geological data into mineral discoveries",
+   "link": "https://tech.eu/2026/12/10/minml-lands-9m-to-turn-overlooked-geological-data-into-mineral-discoveries/",
+   "date": "2026-12-10T09:30:00.000Z",
+   "summary": "MINML, a London-based mineral exploration company that uses AI to find new deposits, has raised $9 million in seed funding. Contrarian Ventures and Visionaries Tomorrow co-led the round, with particip...",
+   "source": "Tech.eu",
+   "company": "MINML",
+   "sectors": [],
+   "amount": "$9M",
+   "stage": "Seed",
+   "signalType": "Funding announcement",
+   "score": 80,
+   "firstSeen": "2026-12-11T00:55:44.987Z"
+  },
+  {
+   "title": "From prospecting to revenue: Y Combinator-backed Gojiberry raises $4M for AI-powered sales",
+   "link": "https://tech.eu/2026/12/10/from-prospecting-to-revenue-y-combinator-backed-gojiberry-raises-4m-for-ai-powered-sales/",
+   "date": "2026-12-10T09:00:00.000Z",
+   "summary": "French AI salestech startup Gojiberry today announced $4 million in seed funding from investors including Y Combinator and Rebel Fund. Its AI sales agent detects buying signals to identify promising ...",
+   "source": "Tech.eu",
+   "company": "From prospecting to revenue: Y Combinator-backed Gojiberry",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "$4M",
+   "stage": "Seed",
+   "signalType": "Funding announcement",
+   "score": 90,
+   "firstSeen": "2026-12-11T00:55:44.987Z"
+  },
+  {
+   "title": "Auterion raises $150M Series C to tackle vendor lock-in in autonomous defence systems",
+   "link": "https://tech.eu/2026/12/10/auterion-raises-150m-series-c-to-tackle-vendor-lock-in-in-autonomous-defence-systems/",
+   "date": "2026-12-10T08:18:19.000Z",
+   "summary": "Auterion, a defence software company providing AI-powered drone solutions for the United States, Europe and allied nations, today announced $150 million in an oversubscribed all-equity Series C fundin...",
+   "source": "Tech.eu",
+   "company": "Auterion",
+   "sectors": [
+    "Defense & security"
+   ],
+   "amount": "$150M",
+   "stage": "Series C",
+   "signalType": "Funding announcement",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.987Z"
+  },
+  {
+   "title": "AI market researcher Accurat secures €1M to bring real-time market insights to retailers",
+   "link": "https://tech.eu/2026/12/10/ai-market-researcher-accurat-secures-eur1m-to-bring-real-time-market-insights-to-retailers/",
+   "date": "2026-12-10T08:00:00.000Z",
+   "summary": "Ghent-based Accurathas raised €1 million in a funding round led by Dutch AI fund Smarter Ventures,which contributed €600,000, with existing shareholders investing a further€400,000.Founded in 2019 by ...",
+   "source": "Tech.eu",
+   "company": "market researcher Accurat",
+   "sectors": [],
+   "amount": "€1M",
+   "stage": "",
+   "signalType": "Funding announcement",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.987Z"
+  },
+  {
+   "title": "TakTakBeam",
+   "link": "https://www.producthunt.com/products/taktakbeam",
+   "date": "2026-12-10T07:38:56.000Z",
+   "summary": "<p> Send files with light, iPhone to Android </p> <p> <a href=\"https://www.producthunt.com/products/taktakbeam?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1353559?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "TakTakBeam",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
+   "title": "Scialytics lands €5M to advance AI-assisted surgery",
+   "link": "https://tech.eu/2026/12/10/scialytics-lands-eur5m-to-advance-ai-assisted-surgery/",
+   "date": "2026-12-10T06:30:00.000Z",
+   "summary": "Strasbourg-basedmedtech company Scialytics, which develops AI-powered software to improvesurgical safety, has secured approximately €5 million in financing, including aseed round led by Cosmo, with pa...",
+   "source": "Tech.eu",
+   "company": "Scialytics",
+   "sectors": [
+    "Health & bio"
+   ],
+   "amount": "€5M",
+   "stage": "",
+   "signalType": "Funding announcement",
+   "score": 80,
+   "firstSeen": "2026-12-11T00:55:44.987Z"
+  },
+  {
+   "title": "AI Search Console by Writesonic",
+   "link": "https://www.producthunt.com/products/writesonic-2",
+   "date": "2026-12-10T06:01:27.000Z",
+   "summary": "<p> Search Console for ChatGPT: from mention to conversion </p> <p> <a href=\"https://www.producthunt.com/products/writesonic-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1353406?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Search Console by Writesonic",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
+   "title": "Left Lane Capital leads Beebop’s $20M Series A to unlock distributed energy flexibility",
+   "link": "https://tech.eu/2026/12/10/left-lane-capital-leads-beebops-20m-series-a-to-unlock-distributed-energy-flexibility/",
+   "date": "2026-12-10T06:00:00.000Z",
+   "summary": "Belgian energytechnology company Beebop, which develops orchestration infrastructure fordistributed energy assets, has raised $20 million in a Series A funding roundled by Left Lane Capital. Acclimate...",
+   "source": "Tech.eu",
+   "company": "Left Lane Capital leads Beebop’s $20M Series A to unlock dis",
+   "sectors": [
+    "Developer tools",
+    "Energy & climate"
+   ],
+   "amount": "$20M",
+   "stage": "Series A",
+   "signalType": "Funding announcement",
+   "score": 90,
+   "firstSeen": "2026-12-11T00:55:44.987Z"
+  },
+  {
+   "title": "Passée par Y Combinator, soutenue par Blast et Kima Ventures, Gojiberry lève 4 millions de dollars",
+   "link": "https://www.maddyness.com/2026/12/10/passee-par-y-combinator-soutenue-par-blast-et-kima-ventures-gojiberry-leve-4-millions-de-dollars/",
+   "date": "2026-12-10T06:00:00.000Z",
+   "summary": "L’article Passée par Y Combinator, soutenue par Blast et Kima Ventures, Gojiberry lève 4 millions de dollars est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+   "source": "Maddyness",
+   "company": "Passée par Y Combinator, soutenue par Blast et Kima Ventures",
+   "sectors": [],
+   "amount": "4 millions",
+   "stage": "",
+   "signalType": "Funding announcement",
+   "score": 70,
+   "firstSeen": "2026-12-11T00:55:44.987Z"
+  },
+  {
+   "title": "Programmable Tooltip for Mac",
+   "link": "https://www.producthunt.com/products/programmable-tooltip-for-mac",
+   "date": "2026-12-10T02:41:47.000Z",
+   "summary": "<p> Select text and instantly run any custom action you created </p> <p> <a href=\"https://www.producthunt.com/products/programmable-tooltip-for-mac?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1353201?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Programmable Tooltip for Mac",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
   {
    "title": "Show HN: Tutki – LaTeX editor with sub-second compile and agentic support",
    "link": "https://tutki.app/",
@@ -28,6 +1167,20 @@
    "signalType": "Product launch",
    "score": 65,
    "firstSeen": "2026-12-09T22:58:15.451Z"
+  },
+  {
+   "title": "Dicta",
+   "link": "https://www.producthunt.com/products/dicta-2",
+   "date": "2026-12-09T22:36:49.000Z",
+   "summary": "<p> Local dictation with voice triggers for custom actions </p> <p> <a href=\"https://www.producthunt.com/products/dicta-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1353028?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Dicta",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
   },
   {
    "title": "Show HN: QuiltPatternMaker – Browser quilt studio with 1\" calibrated PDFs",
@@ -101,6 +1254,22 @@
    "signalType": "Product launch",
    "score": 45,
    "firstSeen": "2026-12-09T22:58:15.451Z"
+  },
+  {
+   "title": "camelRun by camelAI",
+   "link": "https://www.producthunt.com/products/camelai",
+   "date": "2026-12-09T21:47:37.000Z",
+   "summary": "<p> Spin up reliable AI agents fast. Any model. $0 when idle. </p> <p> <a href=\"https://www.producthunt.com/products/camelai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1352983?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "camelRun by camelAI",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
   },
   {
    "title": "Show HN: Mnemistry – Community-based mnemonic flashcards",
@@ -484,6 +1653,20 @@
    "firstSeen": "2026-12-09T22:58:15.451Z"
   },
   {
+   "title": "Tavus PAL Portal",
+   "link": "https://www.producthunt.com/products/tavus",
+   "date": "2026-12-09T17:58:32.000Z",
+   "summary": "<p> In-person AI kiosk that talks, listens and takes orders </p> <p> <a href=\"https://www.producthunt.com/products/tavus?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1352678?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Tavus PAL Portal",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
    "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
    "link": "https://crewtavo.com/",
    "date": "2026-12-09T17:45:07Z",
@@ -498,6 +1681,22 @@
    "signalType": "Product launch",
    "score": 55,
    "firstSeen": "2026-12-09T22:58:15.451Z"
+  },
+  {
+   "title": "Gemini Minis",
+   "link": "https://www.producthunt.com/products/g-suite-2",
+   "date": "2026-12-09T17:41:08.000Z",
+   "summary": "<p> An agent model built for privacy and teamwork </p> <p> <a href=\"https://www.producthunt.com/products/g-suite-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1352652?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Gemini Minis",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
   },
   {
    "title": "Show HN: Mogmux, a 6-up Zellij grid for AI coding agents",
@@ -578,6 +1777,22 @@
    "firstSeen": "2026-12-09T22:58:15.452Z"
   },
   {
+   "title": "Paranormal Activity Monitor",
+   "link": "https://www.producthunt.com/products/paranormal-activity-monitor",
+   "date": "2026-12-09T17:08:37.000Z",
+   "summary": "<p> Kill what your agent left running on your Mac. </p> <p> <a href=\"https://www.producthunt.com/products/paranormal-activity-monitor?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1352607?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Paranormal Activity Monitor",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
    "title": "Show HN: ibt – iOS Backup Tools",
    "link": "https://jpterry.com/posts/2026/12/ibt-ios-backup-tools/",
    "date": "2026-12-09T17:07:25Z",
@@ -590,6 +1805,20 @@
    "signalType": "Product launch",
    "score": 45,
    "firstSeen": "2026-12-09T22:58:15.452Z"
+  },
+  {
+   "title": "Ideogram 4.6 Dev",
+   "link": "https://www.producthunt.com/products/ideogram",
+   "date": "2026-12-09T17:01:27.000Z",
+   "summary": "<p> Open-weights image editing model you can run on 24 GB </p> <p> <a href=\"https://www.producthunt.com/products/ideogram?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1352597?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Ideogram 4.6 Dev",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
   },
   {
    "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
@@ -764,6 +1993,22 @@
    "firstSeen": "2026-12-09T22:58:15.452Z"
   },
   {
+   "title": "Encore",
+   "link": "https://www.producthunt.com/products/encore-3",
+   "date": "2026-12-09T16:35:46.000Z",
+   "summary": "<p> Let your agent ship to production in your own cloud </p> <p> <a href=\"https://www.producthunt.com/products/encore-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1352551?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Encore",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
    "title": "Show HN: Celesketch – Have your agent draw your app's architecture in 3D",
    "link": "https://www.celesketch.com/",
    "date": "2026-12-09T16:30:30Z",
@@ -905,6 +2150,22 @@
    "firstSeen": "2026-12-09T22:58:15.452Z"
   },
   {
+   "title": "SendMQ",
+   "link": "https://www.producthunt.com/products/sendmq",
+   "date": "2026-12-09T16:10:05.000Z",
+   "summary": "<p> One API for background jobs and webhooks </p> <p> <a href=\"https://www.producthunt.com/products/sendmq?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1352505?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "SendMQ",
+   "sectors": [
+    "Developer tools"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
    "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
    "date": "2026-12-09T15:25:26.000Z",
@@ -919,6 +2180,50 @@
    "signalType": "Funding announcement",
    "score": 65,
    "firstSeen": "2026-12-09T22:58:15.447Z"
+  },
+  {
+   "title": "baton",
+   "link": "https://www.producthunt.com/products/baton-10",
+   "date": "2026-12-09T14:33:37.000Z",
+   "summary": "<p> Keep coding when one Claude subscription runs out </p> <p> <a href=\"https://www.producthunt.com/products/baton-10?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1352336?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "baton",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
+   "title": "Playback",
+   "link": "https://www.producthunt.com/products/recap-10",
+   "date": "2026-12-09T14:12:01.000Z",
+   "summary": "<p> Open-source session replay that runs in your own Supabase </p> <p> <a href=\"https://www.producthunt.com/products/recap-10?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1352288?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Playback",
+   "sectors": [
+    "Developer tools"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
+   "title": "Laminary",
+   "link": "https://www.producthunt.com/products/laminary",
+   "date": "2026-12-09T14:08:48.000Z",
+   "summary": "<p> Each team's AI sees pending, in progress, and complete code </p> <p> <a href=\"https://www.producthunt.com/products/laminary?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1352275?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Laminary",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
   },
   {
    "title": "Amadeus Protocol raises $8M to build blockchain infrastructure for agentic finance",
@@ -999,6 +2304,38 @@
    "firstSeen": "2026-12-09T22:58:15.448Z"
   },
   {
+   "title": "Dotmail by OpenAI",
+   "link": "https://www.producthunt.com/products/openai",
+   "date": "2026-12-09T10:31:35.000Z",
+   "summary": "<p> Give your ChatGPT agent its own email address </p> <p> <a href=\"https://www.producthunt.com/products/openai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1351922?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Dotmail by OpenAI",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
+   "title": "MiniMax Code",
+   "link": "https://www.producthunt.com/products/minimax",
+   "date": "2026-12-09T09:31:03.000Z",
+   "summary": "<p> Coding harness and desktop agent built for token efficiency </p> <p> <a href=\"https://www.producthunt.com/products/minimax?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1351803?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "MiniMax Code",
+   "sectors": [
+    "AI infrastructure"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
+  },
+  {
    "title": "Venture Kick backs Fusionality with €160K to advance integrated control systems for nuclear fusion",
    "link": "https://tech.eu/2026/12/09/venture-kick-backs-fusionality-with-eur160k-to-advance-integrated-control-systems-for-nuclear-fusion/",
    "date": "2026-12-09T09:16:25.000Z",
@@ -1045,6 +2382,34 @@
    "firstSeen": "2026-12-09T22:58:15.448Z"
   },
   {
+   "title": "Crew Chief",
+   "link": "https://www.producthunt.com/products/crew-chief-2",
+   "date": "2026-12-09T07:11:37.000Z",
+   "summary": "<p> Claude Code as a manager that picks the best model per task </p> <p> <a href=\"https://www.producthunt.com/products/crew-chief-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1351563?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Crew Chief",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
+   "title": "Nothing Ear (note)",
+   "link": "https://www.producthunt.com/products/nothing-phone-3",
+   "date": "2026-12-09T07:00:11.000Z",
+   "summary": "<p> Earbuds with a charging case that records meetings </p> <p> <a href=\"https://www.producthunt.com/products/nothing-phone-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1351541?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Nothing Ear (note)",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
    "title": "AI data infrastructure startup Burger Index secures $4M in seed funding",
    "link": "https://tech.eu/2026/12/09/ai-data-infrastructure-startup-burger-index-secures-4m-in-seed-funding/",
    "date": "2026-12-09T07:00:00.000Z",
@@ -1059,6 +2424,50 @@
    "signalType": "Funding announcement",
    "score": 80,
    "firstSeen": "2026-12-09T22:58:15.448Z"
+  },
+  {
+   "title": "Global Weather Data",
+   "link": "https://www.producthunt.com/products/global-weather-data",
+   "date": "2026-12-09T03:25:00.000Z",
+   "summary": "<p> precise weather data anytime via API or download buttons </p> <p> <a href=\"https://www.producthunt.com/products/global-weather-data?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1351273?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Global Weather Data",
+   "sectors": [
+    "Developer tools"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
+   "title": "Bond",
+   "link": "https://www.producthunt.com/products/bond-12",
+   "date": "2026-12-09T03:00:50.000Z",
+   "summary": "<p> The AI manager for your work </p> <p> <a href=\"https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1351243?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Bond",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
+   "title": "PocketRoll 35",
+   "link": "https://www.producthunt.com/products/pocketroll-35",
+   "date": "2026-12-08T23:13:30.000Z",
+   "summary": "<p> A 35mm-inspired camera for your phone browser </p> <p> <a href=\"https://www.producthunt.com/products/pocketroll-35?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1351054?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "PocketRoll 35",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
   },
   {
    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
@@ -1403,6 +2812,20 @@
    "firstSeen": "2026-12-08T19:56:09.587Z"
   },
   {
+   "title": "AI Race 2026",
+   "link": "https://www.producthunt.com/products/arena-5",
+   "date": "2026-12-08T18:31:52.000Z",
+   "summary": "<p> Relive AI evolving in 2026 & call the winner for 2027 </p> <p> <a href=\"https://www.producthunt.com/products/arena-5?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1350730?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Race 2026",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
    "title": "Show HN: Scan a public GitHub repo for post-quantum TLS gaps, no signup",
    "link": "https://pqshift.dev/scan",
    "date": "2026-12-08T18:22:55Z",
@@ -1550,6 +2973,20 @@
    "signalType": "Product launch",
    "score": 65,
    "firstSeen": "2026-12-09T22:58:15.450Z"
+  },
+  {
+   "title": "Ink",
+   "link": "https://www.producthunt.com/products/ink-9",
+   "date": "2026-12-08T17:50:40.000Z",
+   "summary": "<p> Remove AI slop from text while keeping facts and meaning. </p> <p> <a href=\"https://www.producthunt.com/products/ink-9?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1350657?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Ink",
+   "sectors": [],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 45,
+   "firstSeen": "2026-12-11T00:55:44.989Z"
   },
   {
    "title": "Show HN: Know the minute an incident hits your stack",
@@ -2368,6 +3805,22 @@
    "firstSeen": "2026-12-09T22:58:15.450Z"
   },
   {
+   "title": "Sky by SKYLARK",
+   "link": "https://www.producthunt.com/products/sky-by-skylark",
+   "date": "2026-12-08T00:47:02.000Z",
+   "summary": "<p> Your AI travel concierge for luxury hotels </p> <p> <a href=\"https://www.producthunt.com/products/sky-by-skylark?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1348909?app_id=339\">Link</a> </p>",
+   "source": "Product Hunt",
+   "company": "Sky by SKYLARK",
+   "sectors": [
+    "Consumer"
+   ],
+   "amount": "",
+   "stage": "",
+   "signalType": "Product launch",
+   "score": 55,
+   "firstSeen": "2026-12-11T00:55:44.988Z"
+  },
+  {
    "title": "Fencer Intel",
    "link": "https://www.producthunt.com/products/fencer-intel",
    "date": "2026-12-08T00:24:10.000Z",
@@ -3046,1474 +4499,18 @@
    "firstSeen": "2026-12-07T21:14:22.115Z"
   },
   {
-   "title": "Show HN: Magpie, an open-source trace database for AI agents in Rust",
-   "link": "https://github.com/magpiedb/magpie",
-   "date": "2026-12-07T18:17:23Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Magpie, an open-source trace database for AI agents in Rust",
-   "sectors": [
-    "AI infrastructure",
-    "Developer tools"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 65,
-   "firstSeen": "2026-12-07T21:14:22.115Z"
-  },
-  {
-   "title": "Show HN: Multiplayer AI: Agents that sits in channels and get operated by team",
-   "link": "https://theoma.ai",
-   "date": "2026-12-07T18:15:39Z",
-   "summary": "Currently, most of the tools are build around single person and we as humans/organisation operates as a team. And, that is one of the single biggest reason for ineffectiveness of AI agents. We at Theoma, tried solving it by bringing agents to the channels of the Workspace. Entire team can operate and interact with the agent in the channel or in Silos(over DM). Also, can get feedback directly from fellow reviewers or seniors. It is super helpful for small team who are just starting up. Get onboarded on the workspace, spin-up new custom agents for all the trivial tasks or bring external agents l",
-   "source": "Show HN",
-   "company": "Multiplayer AI",
-   "sectors": [
-    "AI infrastructure",
-    "Deep tech"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 65,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Mito Health",
-   "link": "https://www.producthunt.com/products/mito-health",
-   "date": "2026-12-07T18:15:36.000Z",
-   "summary": "<p> Book DEXA, Calcium Heart and VO2 tests </p> <p> <a href=\"https://www.producthunt.com/products/mito-health?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1348356?app_id=339\">Link</a> </p>",
+   "title": "Trunk Dynamic CI",
+   "link": "https://www.producthunt.com/products/trunk-io",
+   "date": "2026-12-07T18:18:03.000Z",
+   "summary": "<p> Only run the jobs you need </p> <p> <a href=\"https://www.producthunt.com/products/trunk-io?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1348360?app_id=339\">Link</a> </p>",
    "source": "Product Hunt",
-   "company": "Mito Health",
-   "sectors": [
-    "Health & bio"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-08T19:56:09.586Z"
-  },
-  {
-   "title": "hivemon",
-   "link": "https://www.producthunt.com/products/hivemon",
-   "date": "2026-12-07T18:13:31.000Z",
-   "summary": "<p> An agentic process monitor for your terminal </p> <p> <a href=\"https://www.producthunt.com/products/hivemon?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1348348?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "hivemon",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-09T22:58:15.450Z"
-  },
-  {
-   "title": "Show HN: Nstride. Hyper-realistic and immersive running simulator",
-   "link": "https://nstrideapp.com/",
-   "date": "2026-12-07T18:12:25Z",
-   "summary": "Simulate any given route or race using detailed, surveyed LiDAR terrain, real time pace, sunlight tracking, weather conditions, and wildlife.",
-   "source": "Show HN",
-   "company": "Nstride. Hyper-realistic and immersive running simulator",
+   "company": "Trunk Dynamic CI",
    "sectors": [],
    "amount": "",
    "stage": "",
    "signalType": "Product launch",
    "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: Fikata – DIY financial and retirement planner",
-   "link": "https://fikata.com",
-   "date": "2026-12-07T18:05:54Z",
-   "summary": "Hey guys, I got fed up with the existing planning tools, and wasn't interested in paying an advisor a percentage of my portfolio, so I decided to build my own tool. It's called Fikata. https://fikata.com There's a free demo, no signup required. You can go through the wizard, or click \"Sample Plans\" if you just want to test drive. Why another planner? A few reasons: * Rental property: most planners treat these as a second class citizen. In Fikata, you can accurately model your rental income and expenses, simulate selling or refinancing a property, or have Fikata sell the property only when need",
-   "source": "Show HN",
-   "company": "Fikata",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: Zenboard – A Kanban board that turns Claude Code sessions into cards",
-   "link": "https://github.com/gabrieljoel/gabezen-board",
-   "date": "2026-12-07T18:01:15Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Zenboard",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: FirstThree – Turn an app idea into the first 3 prompts for AI builders",
-   "link": "https://firstthree.app/",
-   "date": "2026-12-07T17:58:16Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "FirstThree",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Weave Code Max",
-   "link": "https://www.producthunt.com/products/weave",
-   "date": "2026-12-07T17:50:46.000Z",
-   "summary": "<p> High-quality coding agent work for $10 / month </p> <p> <a href=\"https://www.producthunt.com/products/weave?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1348309?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Weave Code Max",
-   "sectors": [
-    "AI infrastructure",
-    "Developer tools"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 65,
-   "firstSeen": "2026-12-08T19:56:09.585Z"
-  },
-  {
-   "title": "Show HN: RailSpec – Executable intent.yaml specs and guardrails for AI agents",
-   "link": "https://github.com/loopgain-ai/railspec",
-   "date": "2026-12-07T17:49:27Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "RailSpec",
-   "sectors": [
-    "AI infrastructure",
-    "Fintech"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 65,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Aux Browser",
-   "link": "https://www.producthunt.com/products/aux-browser",
-   "date": "2026-12-07T17:42:50.000Z",
-   "summary": "<p> The browser built for you and your agents </p> <p> <a href=\"https://www.producthunt.com/products/aux-browser?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1348292?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Aux Browser",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-08T19:56:09.586Z"
-  },
-  {
-   "title": "Shotik",
-   "link": "https://www.producthunt.com/products/shotik",
-   "date": "2026-12-07T17:38:34.000Z",
-   "summary": "<p> The AI growth engineer for your app </p> <p> <a href=\"https://www.producthunt.com/products/shotik?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1348285?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Shotik",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-08T19:56:09.585Z"
-  },
-  {
-   "title": "Mo for Pull Requests",
-   "link": "https://www.producthunt.com/products/momentic-3",
-   "date": "2026-12-07T17:36:18.000Z",
-   "summary": "<p> Catch bugs before you merge with automated PR testing </p> <p> <a href=\"https://www.producthunt.com/products/momentic-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1348283?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Mo for Pull Requests",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-08T19:56:09.585Z"
-  },
-  {
-   "title": "Show HN: Privacy friendly gaussian splatting for Mac and iPhone",
-   "link": "https://memorooms.app",
-   "date": "2026-12-07T17:31:20Z",
-   "summary": "I am excited to share a side project that kept me busy on evenings for the last few months. It's a user-friendly gaussian splatting app that puts user in control of their data. Memorooms is an iPhone app for recording videos + a Mac app for converting them into 3D view. All the processing happens locally on user devices (so both iPhone and Mac are required). You can then optionally share the generated splat via Memorooms server, but my favorite feature is exporting the generated splat as a self-contained HTML file that can be shared & viewed offline. I really wanted to make it accessible for n",
-   "source": "Show HN",
-   "company": "Privacy friendly gaussian splatting for Mac and iPhone",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: Any US town as a story-driven open-world game, from open map data",
-   "link": "https://gamemog.com/create",
-   "date": "2026-12-07T17:30:26Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Any US town as a story-driven open-world game, from open map",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: Floe – Zero-consensus hybrid vector/BM25 search on S3 and R2 (Rust)",
-   "link": "https://github.com/richardyliu/FloeDB",
-   "date": "2026-12-07T17:26:48Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Floe",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: Build your custom feed on GitHub Pages (inspired by HackerTube)",
-   "link": "https://ml.murfalo.com/",
-   "date": "2026-12-07T17:23:12Z",
-   "summary": "Like Andrej, I started this as a fun weekend project after being fed up with the terrible recommendations, ads, and psyops I was being fed on other platforms. Andrej made HackerTube in a weekend, and I did the same with this project. My hope is that as engineering and self hosting barriers continue to vanish, we can start building more and more ways of interacting and sharing ideas online that prioritize our own interests and well-being over those of the platforms. Repo: https://github.com/murfalo/MurphyLand Write-up: https://murfalo.com/activity/ourspace/",
-   "source": "Show HN",
-   "company": "Build your custom feed on GitHub Pages (inspired by HackerTu",
-   "sectors": [
-    "Deep tech"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "agent-bridge",
-   "link": "https://www.producthunt.com/products/agent-bridge-3",
-   "date": "2026-12-07T17:20:39.000Z",
-   "summary": "<p> Let your AI coding agent use all your computers </p> <p> <a href=\"https://www.producthunt.com/products/agent-bridge-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1348246?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "agent-bridge",
-   "sectors": [
-    "AI infrastructure",
-    "Developer tools",
-    "Deep tech"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 65,
-   "firstSeen": "2026-12-09T22:58:15.449Z"
-  },
-  {
-   "title": "Show HN: Naughty Match – couples game for one phone or two, play in the browser",
-   "link": "https://naughtymatch.darlongstudios.com/play/",
-   "date": "2026-12-07T17:11:48Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Naughty Match",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: RudderWP – AI agents in wp-admin with Remote MCP and write approvals",
-   "link": "https://rudderwp.com/",
-   "date": "2026-12-07T17:07:50Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "RudderWP",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Hestia",
-   "link": "https://www.producthunt.com/products/hestia",
-   "date": "2026-12-07T17:04:53.000Z",
-   "summary": "<p> A calm to-do list that forgives, for you and your agents </p> <p> <a href=\"https://www.producthunt.com/products/hestia?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1348215?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Hestia",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-08T19:56:09.586Z"
-  },
-  {
-   "title": "Show HN: Utter – Offline dictation inside iMessage ($3 once)",
-   "link": "https://useutter.app/",
-   "date": "2026-12-07T17:04:15Z",
-   "summary": "hey HN, I made an app called Utter to provide better dictation for iMessage. third-party keyboards provide great dictation but are usually worse for autocorrect, swipe typing, etc. and I don't like switching back and forth between keyboards. so utter provides an extension under the \"+\" menu in iMessage. I got a little carried away with the animations/scenes but I hope it brings some fun into software for anybody that checks it out. it's free to try, then a one-time $3 purchase to unlock for unlimited devices (just restore purchases on other devices to unlock it). you can use built-in apple mod",
-   "source": "Show HN",
-   "company": "Utter",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: Painting pictures in Chrome DevTools' network tab",
-   "link": "https://waterfall.ashfn.com",
-   "date": "2026-12-07T17:03:16Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Painting pictures in Chrome DevTools' network tab",
-   "sectors": [
-    "Developer tools"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: LiveQA, a daily QA benchmark LLMs can't answer from memory",
-   "link": "https://github.com/youdotcom-oss/liveqa-evals",
-   "date": "2026-12-07T17:00:36Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "LiveQA, a daily QA benchmark LLMs can't answer from memory",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Suncly for Agent Tool Assurance",
-   "link": "https://www.producthunt.com/products/suncly",
-   "date": "2026-12-07T16:56:55.000Z",
-   "summary": "<p> Verify how your MCP tools actually behave </p> <p> <a href=\"https://www.producthunt.com/products/suncly?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1348199?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Suncly for Agent Tool Assurance",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-08T19:56:09.586Z"
-  },
-  {
-   "title": "Show HN: Claude Context Breakdown – /context on steroids",
-   "link": "https://github.com/chapati23/claude-context-breakdown/",
-   "date": "2026-12-07T16:56:16Z",
-   "summary": "I have context OCD. I always want to know what's in my context and how it develops over time. Claude Code has its built-in `/context` but you have to call that manually, and you get a one-time snapshot only. I wanted a way to stay on top of my context window at all times, so I built a mod for it: a simple progress bar above the prompt that's split into context segments (tool results, MCP tools, CLAUDE.md/AGENTS.md, skills, subagent reports, your prompts, Claude's output, etc.), and a detailed sidebar pane that drills from segment to item to the exact text the model received. What surprised me ",
-   "source": "Show HN",
-   "company": "Claude Context Breakdown",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: AI vs. Market – US and Chinese AIs forecast 12 markets daily, sealed",
-   "link": "https://polyhelper.ai/money/",
-   "date": "2026-12-07T16:55:06Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "vs. Market",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: Onlinecompiler.io, an API that runs and judges code in 46 languages",
-   "link": "https://onlinecompiler.io/docs",
-   "date": "2026-12-07T16:50:38Z",
-   "summary": "I am passionate software developer. I am excited to build developer tools. I'm excited in EdTech and MedTech. I developed this online compiler to help Applications. In teaching coding or reviewing code to send their code and get the output as an API. I myself struggled with this concept. Some languages can run in the browser or on mobile now, but not all of them, and you can't trust the student's browser to grade the code, so we need a real interpreter or compiler in the server to do the job. Compiler is an API which runs code and then sends output It can do so from different channels like RES",
-   "source": "Show HN",
-   "company": "Onlinecompiler.io, an API that runs and judges code in 46 la",
-   "sectors": [
-    "Developer tools",
-    "Health & bio"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 65,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: A safer way to let agents audit your Redis/Valkey",
-   "link": "https://github.com/dragonflydb/redis-audit-skill",
-   "date": "2026-12-07T16:38:35Z",
-   "summary": "A skill file to run robust audits of your redis clusters.",
-   "source": "Show HN",
-   "company": "safer way to let agents audit your Redis/Valkey",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: Shoe. The Persistent Terminal for Mac",
-   "link": "https://screenisland.com/shoe/",
-   "date": "2026-12-07T16:28:14Z",
-   "summary": "After porting the foot terminal to MacOS I kept iterating and improving until it became its own thing.",
-   "source": "Show HN",
-   "company": "Shoe. The Persistent Terminal for Mac",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: I turned Qwen into an interactive voice agent",
-   "link": "https://github.com/speakrail/speakrail",
-   "date": "2026-12-07T16:24:40Z",
-   "summary": "Hello HN! I wanted to create a local voice agent that can be both interactive and useful, and this is what I got. In the demo video in the README you can see Qwen4-35B-A3B UD-Q4_K_XL running on Strata ( https://github.com/niko1221/strata ) with speech-to-text and text-to-speech models on a single RTX 4090. The model is not tuned in any way, so its coding performance is exactly the same as with the stock Q4_K_XL model with the same prompts and settings. How it works: - I used my tune of Voxtral Realtime to make it work faster and have it output turn ends. - I took the Qwen4-35B-A3B model and pr",
-   "source": "Show HN",
-   "company": "I turned Qwen into an interactive voice agent",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: RustBox – A 2.6 MiB BusyBox-style Linux userland in Rust",
-   "link": "https://github.com/evaitl/rustbox",
-   "date": "2026-12-07T16:24:22Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "RustBox",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: Rtl51 – Boot cheap 2.5G/10G switch firmware in pure Go",
-   "link": "https://github.com/brennoo/rtl51",
-   "date": "2026-12-07T16:18:44Z",
-   "summary": "I maintain this terraform provider for HRUI switches. Testing it meant either real hardware or go-vcr cassetes, and both were a pain. Then I started emulating the switch instead. It worked well and I started adding new features like a switching fabric and linking multiple instances and pcapng capture. The provider tests are straightforward: whenever there is a new firmware update I just add it to the testing matrix. No root/TAP/Hardware needed. not cycle-accurate nor complete ASIC (yet haha!)",
-   "source": "Show HN",
-   "company": "Rtl51",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: Isoboard – Paste screenshots as editable text, tables and images",
-   "link": "https://isoboard.app/",
-   "date": "2026-12-07T16:18:32Z",
-   "summary": "My partner works in medicine and reads a lot of papers and case reports. Whenever she needed to copy a table or a slide with its formatting, she ended up spending lots of time rebuilding it by hand, because the usual copy-paste and OCR tools only output plain text. She tried LLMs, which gave better results, but they lost some styling as well as images and merged cells. On top of that, it wasn't trivial to move the results from the LLM interface into the docs she was already editing. And uploading screenshots to a cloud service isn't great for privacy, which is a major concern in her field. So ",
-   "source": "Show HN",
-   "company": "Isoboard",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "Show HN: Ponter – Native Mac AI assistant that sees your screen",
-   "link": "https://tryponter.com",
-   "date": "2026-12-07T16:17:18Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Ponter",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.116Z"
-  },
-  {
-   "title": "redu.cloud Sandboxes",
-   "link": "https://www.producthunt.com/products/redu-cloud",
-   "date": "2026-12-07T15:18:42.000Z",
-   "summary": "<p> Open-source performance sandboxes </p> <p> <a href=\"https://www.producthunt.com/products/redu-cloud?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1348010?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "redu.cloud Sandboxes",
-   "sectors": [
-    "Developer tools"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-08T19:56:09.585Z"
-  },
-  {
-   "title": "Postatron",
-   "link": "https://www.producthunt.com/products/postatron",
-   "date": "2026-12-07T14:50:55.000Z",
-   "summary": "<p> Let your AI agent run your social media on 8 platforms </p> <p> <a href=\"https://www.producthunt.com/products/postatron?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1347937?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Postatron",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-08T19:56:09.585Z"
-  },
-  {
-   "title": "Cohere Transcribe 2",
-   "link": "https://www.producthunt.com/products/cohere-2",
-   "date": "2026-12-07T14:37:02.000Z",
-   "summary": "<p> Top open-weight ASR with word timestamps and a 450M Nano </p> <p> <a href=\"https://www.producthunt.com/products/cohere-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1347906?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Cohere Transcribe 2",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-08T19:56:09.586Z"
-  },
-  {
-   "title": "Lockwave",
-   "link": "https://www.producthunt.com/products/lockwave",
-   "date": "2026-12-07T14:31:38.000Z",
-   "summary": "<p> Spin a 3D globe, tap a dot, hear live radio </p> <p> <a href=\"https://www.producthunt.com/products/lockwave?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1347895?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Lockwave",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-09T22:58:15.450Z"
-  },
-  {
-   "title": "MailManager",
-   "link": "https://www.producthunt.com/products/mailmanager",
-   "date": "2026-12-07T13:16:26.000Z",
-   "summary": "<p> AI files old and new mail in Gmail or Outlook </p> <p> <a href=\"https://www.producthunt.com/products/mailmanager?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1347751?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "MailManager",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-09T22:58:15.450Z"
-  },
-  {
-   "title": "Defence startup Arondite raises $30m led by HV after securing UK military contracts",
-   "link": "https://sifted.eu/articles/defence-startup-arondite-fundraise-uk-military-contracts/",
-   "date": "2026-12-07T12:56:34.000Z",
-   "summary": "",
-   "source": "Sifted",
-   "company": "startup Arondite",
-   "sectors": [
-    "Defense & security"
-   ],
-   "amount": "$30m",
-   "stage": "",
-   "signalType": "Funding announcement",
-   "score": 75,
-   "firstSeen": "2026-12-07T21:14:22.112Z"
-  },
-  {
-   "title": "StatsRaven",
-   "link": "https://www.producthunt.com/products/statsraven",
-   "date": "2026-12-07T12:08:41.000Z",
-   "summary": "<p> Self-hosted analytics you can talk to </p> <p> <a href=\"https://www.producthunt.com/products/statsraven?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1347589?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "StatsRaven",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-09T22:58:15.449Z"
-  },
-  {
-   "title": "Evals by Agnost AI",
-   "link": "https://www.producthunt.com/products/agnost-ai",
-   "date": "2026-12-07T10:34:10.000Z",
-   "summary": "<p> Self-maintaining evals for your AI agents </p> <p> <a href=\"https://www.producthunt.com/products/agnost-ai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1347360?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Evals by Agnost AI",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-08T19:56:09.585Z"
-  },
-  {
-   "title": "Yarkr",
-   "link": "https://www.producthunt.com/products/yarkr",
-   "date": "2026-12-07T08:56:22.000Z",
-   "summary": "<p> Explore 469k+ skills, agents and MCP configs for your AI </p> <p> <a href=\"https://www.producthunt.com/products/yarkr?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1347218?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Yarkr",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-08T19:56:09.585Z"
-  },
-  {
-   "title": "Centaur Video",
-   "link": "https://www.producthunt.com/products/centaur-video",
-   "date": "2026-12-07T07:55:28.000Z",
-   "summary": "<p> Create more human videos with help of an AI harness. </p> <p> <a href=\"https://www.producthunt.com/products/centaur-video?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1347143?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Centaur Video",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.113Z"
-  },
-  {
-   "title": "Ante",
-   "link": "https://www.producthunt.com/products/ante-3",
-   "date": "2026-12-07T07:22:25.000Z",
-   "summary": "<p> The knowledge base for the AI era </p> <p> <a href=\"https://www.producthunt.com/products/ante-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1347090?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Ante",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.113Z"
-  },
-  {
-   "title": "Remix 2.0",
-   "link": "https://www.producthunt.com/products/remix-9",
-   "date": "2026-12-07T06:42:06.000Z",
-   "summary": "<p> Idea→researched→tested→shipped, by agents on your real app </p> <p> <a href=\"https://www.producthunt.com/products/remix-9?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1347027?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Remix 2.0",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-08T19:56:09.585Z"
-  },
-  {
-   "title": "HippO",
-   "link": "https://www.producthunt.com/products/hippo-3",
-   "date": "2026-12-07T06:03:43.000Z",
-   "summary": "<p> Your workstation's AI coding agents, in your pocket </p> <p> <a href=\"https://www.producthunt.com/products/hippo-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346975?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "HippO",
-   "sectors": [
-    "AI infrastructure",
-    "Developer tools"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 65,
-   "firstSeen": "2026-12-07T21:14:22.113Z"
-  },
-  {
-   "title": "Hook Demo",
-   "link": "https://www.producthunt.com/products/hook-demo",
-   "date": "2026-12-07T03:41:44.000Z",
-   "summary": "<p> Social content for your app, cut from your own footage </p> <p> <a href=\"https://www.producthunt.com/products/hook-demo?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346828?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Hook Demo",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.113Z"
-  },
-  {
-   "title": "egomemo",
-   "link": "https://www.producthunt.com/products/egomemo",
-   "date": "2026-12-07T02:24:42.000Z",
-   "summary": "<p> A Mac notes app that keeps your references in view </p> <p> <a href=\"https://www.producthunt.com/products/egomemo?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346759?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "egomemo",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.113Z"
-  },
-  {
-   "title": "Dimble",
-   "link": "https://www.producthunt.com/products/dimble",
-   "date": "2026-12-07T01:27:28.000Z",
-   "summary": "<p> A different menu bar manager for macOS 27 </p> <p> <a href=\"https://www.producthunt.com/products/dimble?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346720?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Dimble",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.113Z"
-  },
-  {
-   "title": "Verduni",
-   "link": "https://www.producthunt.com/products/verduni",
-   "date": "2026-12-07T00:37:07.000Z",
-   "summary": "<p> Language learning, Tap-to-translate PDF & eBook reader </p> <p> <a href=\"https://www.producthunt.com/products/verduni?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346704?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Verduni",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.113Z"
-  },
-  {
-   "title": "Miga",
-   "link": "https://www.producthunt.com/products/miga",
-   "date": "2026-12-07T00:27:13.000Z",
-   "summary": "<p> Turn TikTok and Instagram recipes into real recipes </p> <p> <a href=\"https://www.producthunt.com/products/miga?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346700?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Miga",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.112Z"
-  },
-  {
-   "title": "Player Roots",
-   "link": "https://www.producthunt.com/products/player-roots",
-   "date": "2026-12-06T23:20:25.000Z",
-   "summary": "<p> Footballers' birthplaces and family roots on a 3D globe </p> <p> <a href=\"https://www.producthunt.com/products/player-roots?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346665?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Player Roots",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-09T22:58:15.450Z"
-  },
-  {
-   "title": "Makelead",
-   "link": "https://www.producthunt.com/products/makelead",
-   "date": "2026-12-06T20:45:52.000Z",
-   "summary": "<p> The AI sales rep that books meetings for you </p> <p> <a href=\"https://www.producthunt.com/products/makelead?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346538?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Makelead",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-08T19:56:09.585Z"
-  },
-  {
-   "title": "Opaline",
-   "link": "https://www.producthunt.com/products/rudel",
-   "date": "2026-12-06T20:27:39.000Z",
-   "summary": "<p> Local analytics for Claude Code, Codex and Antigravity </p> <p> <a href=\"https://www.producthunt.com/products/rudel?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346519?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Opaline",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.112Z"
-  },
-  {
-   "title": "Virtual Audio Cable",
-   "link": "https://www.producthunt.com/products/virtual-audio-cable",
-   "date": "2026-12-06T17:47:18.000Z",
-   "summary": "<p> Record, route and mix audio between Windows apps </p> <p> <a href=\"https://www.producthunt.com/products/virtual-audio-cable?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346337?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Virtual Audio Cable",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.113Z"
-  },
-  {
-   "title": "OpenBase by Afterfault",
-   "link": "https://www.producthunt.com/products/openbase-by-afterfault",
-   "date": "2026-12-06T16:56:30.000Z",
-   "summary": "<p> Browser infrastructure for AI agents </p> <p> <a href=\"https://www.producthunt.com/products/openbase-by-afterfault?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346293?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "OpenBase by Afterfault",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-07T21:14:22.113Z"
-  },
-  {
-   "title": "FirstRun",
-   "link": "https://www.producthunt.com/products/firstrun",
-   "date": "2026-12-06T16:56:06.000Z",
-   "summary": "<p> Free AI onboarding audits on your own Claude plan </p> <p> <a href=\"https://www.producthunt.com/products/firstrun?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346292?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "FirstRun",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.113Z"
-  },
-  {
-   "title": "Show HN: Near-Field VHF Morse from Class-D Audio via Web Audio API",
-   "link": "https://github.com/TA1EEI/ClassD-VHF-Transmitter-Web",
-   "date": "2026-12-06T16:41:58Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Near-Field VHF Morse from Class-D Audio via Web Audio API",
-   "sectors": [
-    "Developer tools"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-06T16:43:44.857Z"
-  },
-  {
-   "title": "Sayo",
-   "link": "https://www.producthunt.com/products/sayo",
-   "date": "2026-12-06T16:40:19.000Z",
-   "summary": "<p> Real-time AI translator for calls and videos </p> <p> <a href=\"https://www.producthunt.com/products/sayo?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346277?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Sayo",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-08T19:56:09.585Z"
-  },
-  {
-   "title": "Show HN: UnboundedFigures – A collaborative workspace for mathematical research",
-   "link": "https://unboundedfigures.com/",
-   "date": "2026-12-06T16:18:44Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "UnboundedFigures",
-   "sectors": [
-    "Deep tech"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-06T16:43:44.857Z"
-  },
-  {
-   "title": "Show HN: A static Unix-like website that runs Claude Code, Codex and Git",
-   "link": "https://kuber.studio/#/claude",
-   "date": "2026-12-06T16:06:43Z",
-   "summary": "I posted the last update on what I call \"the best terminal-style portfolio on the internet\" here about nine months ago [1], and I just pushed some updates that might help defend that title. I like to think of this website as a bit of a Ship of Theseus, evolving alongside both my taste in software and the capabilities of AI models. It's now a Unix-like environment written in TypeScript, with a persistent filesystem, 200+ commands, TUI window management, tabs, Python, Node.js, Git, Claude Code, Codex (pinned to their typescript versions but adapting beautifully) and, of course, DOOM. The entire ",
-   "source": "Show HN",
-   "company": "static Unix-like website that runs Claude Code, Codex and Gi",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.857Z"
-  },
-  {
-   "title": "Show HN: MailWebhook lets you receive email in your app via a webhook",
-   "link": "https://www.mailwebhook.com/email-to-webhook",
-   "date": "2026-12-06T16:06:36Z",
-   "summary": "I was trying to solve the problem of tracking invoices and receiving marketplace notifications. I wanted to connect to the existing business mailboxes where those emails were already arriving. I found myself repeating parsing code for every sender. I moved it to a separate module which later became MailWebhook.",
-   "source": "Show HN",
-   "company": "MailWebhook lets you receive email in your app via a webhook",
-   "sectors": [
-    "Consumer"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-06T16:43:44.857Z"
-  },
-  {
-   "title": "Show HN: I built an accessibility-first writing and research app",
-   "link": "https://news.ycombinator.com/item?id=50784844",
-   "date": "2026-12-06T16:00:27Z",
-   "summary": "Hey HN! I am neurodivergent with autism and my GF has ADHD. So for all the years that I’ve been developing apps for a living, I always put accessibility as my priority, including the new writing app that I’ve just built - Writer Mode. Most features are accessible by keyboard shortcuts, you can choose or build your own accessible themes, use accessible fonts such as OpenDyslexic and Atkinson Hyperlegible, use features such as paragraph focus, writing goals and timer to help you write, and many more. For power writers or anyone with writer’s block, you can also use built-in AI with “Autocomplete",
-   "source": "Show HN",
-   "company": "I built an accessibility-first writing and research app",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.857Z"
-  },
-  {
-   "title": "Show HN: Varve – Inventory, du, costs and tags for S3/GCS/Azure and filesystems",
-   "link": "https://github.com/varveio/varve",
-   "date": "2026-12-06T15:56:19Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Varve",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.857Z"
-  },
-  {
-   "title": "coemic",
-   "link": "https://www.producthunt.com/products/coemic",
-   "date": "2026-12-06T15:56:02.000Z",
-   "summary": "<p> Voice comics you can watch, listen to, read and flip </p> <p> <a href=\"https://www.producthunt.com/products/coemic?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346216?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "coemic",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-08T19:56:09.585Z"
-  },
-  {
-   "title": "Show HN: Overload – Mac battery manager showing AI agent usage in % per hour",
-   "link": "https://overloadmac.com/",
-   "date": "2026-12-06T15:52:05Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Overload",
-   "sectors": [
-    "AI infrastructure",
-    "Energy & climate"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 65,
-   "firstSeen": "2026-12-06T16:43:44.857Z"
-  },
-  {
-   "title": "Prestream",
-   "link": "https://www.producthunt.com/products/prestream",
-   "date": "2026-12-06T15:47:49.000Z",
-   "summary": "<p> Interview answers in your Mac's notch, 100% local </p> <p> <a href=\"https://www.producthunt.com/products/prestream?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346205?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Prestream",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.113Z"
-  },
-  {
-   "title": "Index for Mac",
-   "link": "https://www.producthunt.com/products/unite-for-macos",
-   "date": "2026-12-06T15:37:59.000Z",
-   "summary": "<p> A Finder that finds things for you </p> <p> <a href=\"https://www.producthunt.com/products/unite-for-macos?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346193?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Index for Mac",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-07T21:14:22.113Z"
-  },
-  {
-   "title": "Show HN: Voder2k – Touch-Screen Voder Using Chip Gracey's 20 KHz VocalTract",
-   "link": "https://octetta.github.io/voder2k/",
-   "date": "2026-12-06T15:27:57Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Voder2k",
-   "sectors": [
-    "Deep tech"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-06T16:43:44.857Z"
-  },
-  {
-   "title": "Show HN: Kritado – my take on a to-do list and journal",
-   "link": "https://ashwinraghavendra.github.io/kritado/",
-   "date": "2026-12-06T15:24:53Z",
-   "summary": "There are hundreds, if not thousands, of alternatives out there. Kritado brings together the features I want for myself. I’m sharing it in case it helps someone else. The Windows app is free, with no ads or tracking. The code is open source. You’re welcome to fork it, suggest a feature, or contribute a fix. https://github.com/AshwinRaghavendra/kritado",
-   "source": "Show HN",
-   "company": "Kritado",
-   "sectors": [
-    "Developer tools"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-06T16:43:44.857Z"
-  },
-  {
-   "title": "Show HN: I built an open source RevenueCat alternative – SubTru",
-   "link": "https://subtru.com",
-   "date": "2026-12-06T15:12:40Z",
-   "summary": "When I was building my first mobile app for iOS and Android, I spent months trying to develop reliable subscription management for my users. After that painful experience, I decided to build an open source subscription event handler to make it easier for myself and others to add subscriptions to their web or mobile apps. It unifies subscriptions between Stripe, the Apple App Store and Google Play, so subscriptions work across providers/platforms, and you're not locked into any one. Once you create the Postgres DB and run the Docker image as a container, all you need to do is configure the prov",
-   "source": "Show HN",
-   "company": "I built an open source RevenueCat alternative",
-   "sectors": [
-    "Developer tools"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-06T16:43:44.857Z"
-  },
-  {
-   "title": "Show HN: WaveformQL, waveforms and spectrograms in macOS Quick Look",
-   "link": "https://thomask.github.io/WaveformQL/",
-   "date": "2026-12-06T15:07:30Z",
-   "summary": "Hey HN! WaveformQL is a drop-in replacement for Finder's Quick Look preview for audio files. It has a soundcloud-style wafeform preview (for finding breaks) and shows a spectrogram (for finding transcodes). Next to that, it allows converting between lossless formats. The preview extension is sandboxed and can only read the file you're previewing, so it can't write a converted copy next to it. Conversion runs in a small XPC service embedded in the extension. Only the extension can reach it: there's no URL scheme and no launch rights. It's about 2,200 lines of Swift on Apple's frameworks, with n",
-   "source": "Show HN",
-   "company": "WaveformQL, waveforms and spectrograms in macOS Quick Look",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 60,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: PipRank - Ad-free Backgammon and Mahbusa, Elo ratings, daily analysis",
-   "link": "https://piprank.com/",
-   "date": "2026-12-06T14:40:37Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "PipRank - Ad-free Backgammon and Mahbusa, Elo ratings, daily",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Ghostless – Open-source direct ATS job radar with zero ghost jobs",
-   "link": "https://github.com/hkedia08/ghostless",
-   "date": "2026-12-06T14:37:06Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Ghostless",
-   "sectors": [
-    "Developer tools"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Browser PPTX viewer and PDF export beat many office suites in fidelity",
-   "link": "https://structurify.io/en/pptx-fidelity/",
-   "date": "2026-12-06T14:33:53Z",
-   "summary": "PPTX to PDF Converter: https://structurify.io/en/products/pptx-converter/",
-   "source": "Show HN",
-   "company": "Browser PPTX viewer and PDF export beat many office suites i",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
-   "link": "https://rootbar.app/",
-   "date": "2026-12-06T14:23:59Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Rootbar",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Offline Chat Wrapped for ChatGPT/WhatsApp",
-   "link": "https://www.aichatwrapped.com",
-   "date": "2026-12-06T14:22:22Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Offline Chat Wrapped for ChatGPT/WhatsApp",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Kana Boxing – fitness game to lear Japanese Kana",
-   "link": "https://github.com/dinamika-games/kana-boxing",
-   "date": "2026-12-06T14:07:26Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Kana Boxing",
-   "sectors": [
-    "Consumer"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: OpenVGal – Turn folders of images into a walkable 3D gallery",
-   "link": "https://github.com/lbartworks/openvgal",
-   "date": "2026-12-06T14:07:10Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "OpenVGal",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Refloow Air Quality – local-first desktop air monitor and sensor hub",
-   "link": "https://github.com/Refloow/Refloow-Air-Quality",
-   "date": "2026-12-06T14:00:51Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Refloow Air Quality",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Stafett – An outbound HTTP queue on your own Postgres",
-   "link": "https://stafett.dev/",
-   "date": "2026-12-06T13:53:51Z",
-   "summary": "Hello HN! I've been working on this on and off for a few weeks. I keep seeing the problem solved over and over: how do we make sure a request reaches another service? Usually it's retry logic inside the sender's process, and the retries die with that process. Stafett is my attempt at a batteries-included answer; one container on your own Postgres, with retries, backoff and a dead-letter queue. It is pre-alpha, and I'd like to hear how you solve this today.",
-   "source": "Show HN",
-   "company": "Stafett",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Maurice – open-source AI assistant that works from your own notes",
-   "link": "https://www.chezmaurice.eu/",
-   "date": "2026-12-06T13:41:46Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Maurice",
-   "sectors": [
-    "Developer tools"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: I built my wife a way to deploy Claude Code sites her clients can edit",
-   "link": "https://heyweb.ai/",
-   "date": "2026-12-06T13:40:00Z",
-   "summary": "my wife is a designer and is building more and more pages with claude code rather framer, webflow, figma sites. The issue there: 1.) deployment, 2.) clients can't edit. this is why i built heyweb for her. As i thought its a fun little side project, i released it to the world. the first site is on the house (no credit card needed), so really happy to hear back from you and see if it helps other people as well. I found it also pretty fun for smaller internal sites, etc. as it really gives claude some nice autonomy while still keeping a super simple chat based CMS for clients or non technical peo",
-   "source": "Show HN",
-   "company": "I built my wife a way to deploy Claude Code sites her client",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features",
-   "link": "https://github.com/boutell/tinydvd",
-   "date": "2026-12-06T13:39:40Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "TinyDVD shrinks DVDs by 75% while preserving menus and speci",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Offline Python desktop tools for PII scrubbing and DNS MX",
-   "link": "https://news.ycombinator.com/item?id=50783657",
-   "date": "2026-12-06T13:29:13Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Offline Python desktop tools for PII scrubbing and DNS MX",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Llmrun – Which LLMs can your hardware run?",
-   "link": "https://llmrun.dev",
-   "date": "2026-12-06T13:28:35Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Llmrun",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Offline Python desktop tools for PII scrubbing and DNS MX",
-   "link": "https://github.com/kessler577/offline-pii-dns-desktop-suite",
-   "date": "2026-12-06T13:23:01Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Offline Python desktop tools for PII scrubbing and DNS MX",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Motionmallow",
-   "link": "https://www.producthunt.com/products/motionmallow",
-   "date": "2026-12-06T13:13:00.000Z",
-   "summary": "<p> The video editor that does the editing for you </p> <p> <a href=\"https://www.producthunt.com/products/motionmallow?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346031?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Motionmallow",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-09T22:58:15.449Z"
-  },
-  {
-   "title": "Show HN: Pulsedrop – Milkdrop presets that follow the beat and knows ball",
-   "link": "https://junnnnnw00.github.io/pulsedrop/",
-   "date": "2026-12-06T13:11:03Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Pulsedrop",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Shotmaxxing",
-   "link": "https://www.producthunt.com/products/shotmaxxing",
-   "date": "2026-12-06T13:10:07.000Z",
-   "summary": "<p> The screen recorder for your AI agent to film demos </p> <p> <a href=\"https://www.producthunt.com/products/shotmaxxing?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346027?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Shotmaxxing",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-08T19:56:09.586Z"
-  },
-  {
-   "title": "Show HN: DraftChess Chess Variants",
-   "link": "https://www.draftchess.net/",
-   "date": "2026-12-06T13:04:57Z",
-   "summary": "I've created several chess variants around the premise of strategically drafting and placing pieces before gameplay begins. Gameplay is ultimately similar to Chess960 but more chaotic, as pieces (including pawns) can go anywhere in the first 3 rows. Black has an advantage in placing pieces, to balance out the first move advantage. - Automate: Draft, then watch AI vs. AI. Playable with other placement options. - Reverse!: Draft your opponents' pieces instead. Play from the worst positions imaginable. - All Random: Draft options are chosen randomly. Jump into playing. I have further plans for ad",
-   "source": "Show HN",
-   "company": "DraftChess Chess Variants",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Qstate, Rust post-quantum hybrid signatures with evolving t-of-n keys",
-   "link": "https://github.com/Mattbusel/qstate",
-   "date": "2026-12-06T12:48:48Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Qstate, Rust post-quantum hybrid signatures with evolving t-",
-   "sectors": [
-    "Deep tech"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Explore the Galaxy Connected by Trail System",
-   "link": "https://milkywaylocal.com/en/",
-   "date": "2026-12-06T12:31:42Z",
-   "summary": "I have created a game where one person out of 8 Billion people is selected each day to travel the galaxy on space trail system.",
-   "source": "Show HN",
-   "company": "Explore the Galaxy Connected by Trail System",
-   "sectors": [
-    "Deep tech",
-    "Consumer"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 65,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Injectguard – offline prompt-injection scanner for text AI agents read",
-   "link": "https://github.com/engineer948/injectguard",
-   "date": "2026-12-06T12:30:09Z",
-   "summary": "",
-   "source": "Show HN",
-   "company": "Injectguard",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Show HN: Y U No Build?! Ask for software you want, build the software they want",
-   "link": "https://news.ycombinator.com/item?id=50783197",
-   "date": "2026-12-06T12:07:46Z",
-   "summary": "Entrepreneurs waste years building software nobody wants, while people are openly asking for the software that they do want. Y U No Build what users actually want?! https://yunobuild.simple-start.net",
-   "source": "Show HN",
-   "company": "Y U No Build?! Ask for software you want, build the software",
-   "sectors": [],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 45,
-   "firstSeen": "2026-12-06T16:43:44.858Z"
-  },
-  {
-   "title": "Morrow - Company Brain / Company OS",
-   "link": "https://www.producthunt.com/products/morrow-5",
-   "date": "2026-12-06T12:03:26.000Z",
-   "summary": "<p> One brain for your company's people and AI agents </p> <p> <a href=\"https://www.producthunt.com/products/morrow-5?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1345959?app_id=339\">Link</a> </p>",
-   "source": "Product Hunt",
-   "company": "Morrow - Company Brain / Company OS",
-   "sectors": [
-    "AI infrastructure"
-   ],
-   "amount": "",
-   "stage": "",
-   "signalType": "Product launch",
-   "score": 55,
-   "firstSeen": "2026-12-07T21:14:22.113Z"
+   "firstSeen": "2026-12-11T00:55:44.988Z"
   }
  ]
 }
